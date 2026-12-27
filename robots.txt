@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aura-houpacky.github.io/sitemap.xml
+Sitemap: https://artvertigo.cz/sitemap.xml
