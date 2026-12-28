@@ -628,7 +628,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 document.addEventListener("DOMContentLoaded", function() {
-    const GA_ID = 'G-VASEID'; // ZDE NAPIŠTE SVÉ ID Z GOOGLE ANALYTICS (např. G-12345ABCDE)
+    const GA_ID = 'G-4W7NY937H7'; // ZDE NAPIŠTE SVÉ ID Z GOOGLE ANALYTICS (např. G-12345ABCDE)
     const consent = localStorage.getItem('artvertigo_cookie_consent');
 
     function loadGoogleAnalytics() {
@@ -636,7 +636,7 @@ document.addEventListener("DOMContentLoaded", function() {
         const script = document.createElement('script');
         script.id = 'ga-script';
         script.async = true;
-        script.src = 'https://googletagmanager.com' + GA_ID;
+        script.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
         document.head.appendChild(script);
 
         window.dataLayer = window.dataLayer || [];
