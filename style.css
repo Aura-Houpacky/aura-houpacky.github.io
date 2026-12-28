@@ -43,6 +43,7 @@ header {
     color: #4a5d4e;
     font-size: 1.2rem;
     cursor: pointer;
+    text-decoration: none;
 }
 
 nav ul {
