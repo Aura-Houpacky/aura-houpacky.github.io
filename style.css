@@ -1344,3 +1344,75 @@ footer {
                 height: 350px;
             }
         }
+
+
+
+/* --- Styly pro stránku Poradna (jak-zavesit-houpacku.html) --- */
+.guide-container {
+    max-width: 860px;
+    margin: 40px auto;
+    padding: 0 20px;
+    line-height: 1.7;
+}
+.guide-lead {
+    font-size: 1.08em;
+    opacity: 0.9;
+}
+.guide-hero-img {
+    width: 100%;
+    max-width: 680px;
+    max-height: 420px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    margin: 25px auto 35px auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+.guide-section {
+    margin-bottom: 40px;
+}
+.guide-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+.guide-card {
+    background: rgba(128, 128, 128, 0.06);
+    border: 1px solid rgba(128, 128, 128, 0.15);
+    border-radius: 10px;
+    padding: 22px;
+}
+.guide-card h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.15em;
+}
+.guide-card p {
+    margin: 0;
+    font-size: 0.96em;
+}
+.guide-tip {
+    background: rgba(128, 128, 128, 0.08);
+    border-left: 4px solid currentColor;
+    padding: 18px 22px;
+    border-radius: 0 10px 10px 0;
+    margin: 35px 0;
+}
+.guide-cta {
+    background: rgba(128, 128, 128, 0.08);
+    padding: 32px 24px;
+    border-radius: 12px;
+    margin: 45px 0;
+    text-align: center;
+}
+.guide-cta-btn {
+    display: inline-block;
+    text-decoration: none;
+    margin-top: 12px;
+}
+.footer-link {
+    color: inherit;
+    text-decoration: underline;
+}
