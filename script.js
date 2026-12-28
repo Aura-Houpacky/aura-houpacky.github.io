@@ -627,4 +627,57 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 });
 
+document.addEventListener("DOMContentLoaded", function() {
+    const GA_ID = 'G-VASEID'; // ZDE NAPIŠTE SVÉ ID Z GOOGLE ANALYTICS (např. G-12345ABCDE)
+    const consent = localStorage.getItem('artvertigo_cookie_consent');
+
+    function loadGoogleAnalytics() {
+        if (document.getElementById('ga-script')) return;
+        const script = document.createElement('script');
+        script.id = 'ga-script';
+        script.async = true;
+        script.src = 'https://googletagmanager.com' + GA_ID;
+        document.head.appendChild(script);
+
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        window.gtag = gtag;
+        gtag('js', new Date());
+        gtag('config', GA_ID);
+    }
+
+    if (consent === 'accepted') {
+        loadGoogleAnalytics();
+        return;
+    }
+
+    if (consent === 'rejected') {
+        return;
+    }
+
+    const banner = document.createElement('div');
+    banner.id = 'cookie-banner';
+    banner.style.cssText = 'position:fixed;bottom:0;left:0;right:0;background:#222;color:#fff;padding:16px 20px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;z-index:9999;font-size:14px;box-shadow:0 -2px 10px rgba(0,0,0,0.2);';
+    banner.innerHTML = `
+        <div style="max-width:750px;">
+            Tento web používá analytické cookies (Google Analytics) ke zlepšování našich služeb. Více informací najdete v <a href="/gdpr.html" style="color:#fff;text-decoration:underline;">Zásadách ochrany osobních údajů</a>.
+        </div>
+        <div style="display:flex;gap:10px;">
+            <button id="cookie-reject" style="background:transparent;color:#ccc;border:1px solid #666;padding:8px 14px;cursor:pointer;border-radius:4px;">Odmítnout</button>
+            <button id="cookie-accept" style="background:#fff;color:#111;border:none;padding:8px 16px;font-weight:bold;cursor:pointer;border-radius:4px;">Souhlasím</button>
+        </div>
+    `;
+    document.body.appendChild(banner);
+
+    document.getElementById('cookie-accept').onclick = function() {
+        localStorage.setItem('artvertigo_cookie_consent', 'accepted');
+        banner.remove();
+        loadGoogleAnalytics();
+    };
+
+    document.getElementById('cookie-reject').onclick = function() {
+        localStorage.setItem('artvertigo_cookie_consent', 'rejected');
+        banner.remove();
+    };
+});
 
