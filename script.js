@@ -681,3 +681,29 @@ document.addEventListener("DOMContentLoaded", function() {
     };
 });
 
+
+document.addEventListener("DOMContentLoaded", function() {
+    const fields = ['name', 'email', 'tel', 'phone'];
+
+    fields.forEach(field => {
+        const inputs = document.querySelectorAll(`input[name*="${field}"], input[type="${field}"]`);
+        const savedValue = localStorage.getItem('artvertigo_user_' + field);
+        if (savedValue) {
+            inputs.forEach(input => {
+                if (!input.value) input.value = savedValue;
+            });
+        }
+    });
+
+    document.querySelectorAll('form').forEach(form => {
+        form.addEventListener('submit', function() {
+            fields.forEach(field => {
+                const input = form.querySelector(`input[name*="${field}"], input[type="${field}"]`);
+                if (input && input.value.trim() !== '') {
+                    localStorage.setItem('artvertigo_user_' + field, input.value.trim());
+                }
+            });
+        });
+    });
+});
+
