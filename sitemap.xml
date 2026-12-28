@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org">
+<urlset xmlns="http://sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://artvertigo.cz</loc>
     <lastmod>2026-12-28</lastmod>
@@ -11,17 +11,17 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://artvertigo.cz/udrzitelnost.html</loc>
+    <loc>https://artvertigo.cz/jak-zavesit-houpacku.html</loc>
     <lastmod>2026-12-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://artvertigo.cz/kontakt.html</loc>
+    <loc>https://artvertigo.cz/udrzitelnost.html</loc>
     <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://artvertigo.cz/jak-zavesit-houpacku.html</loc>
+    <loc>https://artvertigo.cz/kontakt.html</loc>
     <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
   </url>
